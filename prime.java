@@ -6,8 +6,8 @@ public class prime {
         int num;
         int count = 0;
 
-        Scanner man = new Scanner(System.in);
-        num = man.nextInt();
+        Scanner sc = new Scanner(System.in);
+        num = sc.nextInt();
 
         if(num > 1) {
 
@@ -23,6 +23,6 @@ public class prime {
         else
             System.out.println("The given number " + num + " is a Composite number");
 
-        man.close();
+        sc.close();
     }
 }
