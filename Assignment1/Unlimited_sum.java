@@ -14,8 +14,10 @@ public class Unlimited_sum {
             int num = si.nextInt();
             sum = sum + num;
             System.out.println("The sum is " + sum);
-            if(num == ch)
+            if(num == ch) {
                 System.exit(0);
+                si.close();
+            }
         }
     }
 }
