@@ -1,9 +1,9 @@
-package Assignment3;
+package Simple_programs;
 
 import java.util.Scanner;
 
 public class FactorsOf_n {
-    
+
     public static void main(String[] args) {
         
         Scanner fix = new Scanner(System.in);
