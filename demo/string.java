@@ -3,7 +3,7 @@ public class string {
 
         String s = "Don't trouble the trouble, if you trouble the trouble, trouble troubles you.";
         int count = 0;
-        for(int i = 0; i < wow.length(); i++) {
+        for(int i = 0; i < s.length(); i++) {
             if (s.charAt(i) != 'e' && s.charAt(i) != 't') {
                 count++;
             }
