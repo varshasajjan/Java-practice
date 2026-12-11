@@ -1,5 +1,5 @@
 //This code is written to find the value of Subtraction of sum of digits of a number from it's product.
-package Simple_programs;
+package Level_Easy;
 
 import java.util.Scanner;
 

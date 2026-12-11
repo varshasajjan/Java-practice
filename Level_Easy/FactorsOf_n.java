@@ -1,4 +1,4 @@
-package Simple_programs;
+package Level_Easy;
 
 import java.util.Scanner;
 
