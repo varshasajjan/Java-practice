@@ -18,9 +18,9 @@ public class NprNcr {
         int temp = n - r;
         while(n > 0) {
             sum_n = sum_n * n;
-            if(r != 0)
+            if(r > 0)
                 sum_r = sum_r * r;
-            if(temp != 0)
+            if(temp > 0)
                 sum_temp = sum_temp * temp;
             n --;
             r--;
